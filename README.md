@@ -17,6 +17,7 @@
 需要 macOS 14+、Apple Command Line Tools（Swift 6）以及 Python 3。
 
 ```sh
+chmod +x scripts/*.sh
 ./scripts/build.sh
 open dist/便签.app
 ```
